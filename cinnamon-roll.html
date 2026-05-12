@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Ultimate Cinnamon Roll - History & Recipe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --cream: #FDF5E6;
+            --warm-brown: #5D4037;
+            --golden: #C5A059;
+            --cinnamon: #D2691E;
+            --dark-brown: #3E2723;
+            --white: #FFFFFF;
+            --soft-shadow: 0 10px 30px rgba(93, 64, 55, 0.1);
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--cream);
+            color: var(--dark-brown);
+            line-height: 1.8;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1509365465985-25d11c17e812?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            text-align: center;
+            position: relative;
+        }
+
+        header::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 100px;
+            background: linear-gradient(transparent, var(--cream));
+        }
+
+        .hero-content h1 {
+            font-size: clamp(2.5rem, 8vw, 4.5rem);
+            margin-bottom: 0.5rem;
+            letter-spacing: 2px;
+        }
+
+        .hero-content p {
+            font-size: clamp(1.1rem, 3vw, 1.8rem);
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        section {
+            margin-bottom: 5rem;
+            background: var(--white);
+            padding: clamp(1.5rem, 5vw, 3.5rem);
+            border-radius: 20px;
+            box-shadow: var(--soft-shadow);
+            border: 1px solid rgba(197, 160, 89, 0.1);
+        }
+
+        h2 {
+            color: var(--cinnamon);
+            border-bottom: 2px solid var(--golden);
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+        }
+
+        .history-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        .recipe-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+
+        .servings-control {
+            background: var(--cream);
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            border: 1px solid var(--golden);
+        }
+
+        .servings-control input {
+            width: 50px;
+            padding: 0.5rem;
+            border: 1px solid var(--golden);
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+
+        .ingredients-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .ingredients-list li {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .ingredient-amount {
+            font-weight: bold;
+            color: var(--warm-brown);
+        }
+
+        .instructions ol {
+            padding-left: 1.5rem;
+        }
+
+        .instructions li {
+            margin-bottom: 1.5rem;
+            padding-left: 0.5rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem;
+            background: var(--dark-brown);
+            color: var(--cream);
+        }
+
+        @media (max-width: 600px) {
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+            .container {
+                padding: 1rem;
+            }
+            section {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="hero-content">
+            <h1>The Perfect Cinnamon Roll</h1>
+            <p>A journey through time and flavor</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <section id="history">
+            <h2>The Sweet History</h2>
+            <div class="history-grid">
+                <p>Cinnamon has a long and storied history, dating back to <strong>Ancient Egypt</strong>. Originally prized for its medicinal qualities, it was one of the most expensive spices in the world.</p>
+                <p>The modern cinnamon roll as we know it today was born in <strong>Sweden</strong> (known as <em>kanelbullar</em>) and <strong>Germany</strong> (<em>schnecken</em>) in the 1920s, when spices and sugar became more accessible to the public.</p>
+                <p>In <strong>North America</strong>, the recipe evolved into a richer, sweeter treat, often topped with thick cream cheese frosting, popularized by iconic bakeries like Cinnabon.</p>
+            </div>
+        </section>
+
+        <section id="recipe">
+            <div class="recipe-header">
+                <h2>The "Best Ever" Recipe</h2>
+                <div class="servings-control">
+                    <label for="servings">Servings (Rolls):</label>
+                    <input type="number" id="servings" value="12" min="1" step="1">
+                </div>
+            </div>
+
+            <div class="ingredients">
+                <h3>Ingredients</h3>
+
+                <h4>For the Dough</h4>
+                <ul class="ingredients-list" id="dough-ingredients">
+                    <li><span>All-purpose flour</span> <span class="ingredient-amount" data-base="4.75">4.75 cups</span></li>
+                    <li><span>Granulated sugar</span> <span class="ingredient-amount" data-base="0.33">0.33 cup</span></li>
+                    <li><span>Instant Rise Yeast</span> <span class="ingredient-amount" data-base="4.5">4.5 tsp</span></li>
+                    <li><span>Salt</span> <span class="ingredient-amount" data-base="1">1 tsp</span></li>
+                    <li><span>Whole milk</span> <span class="ingredient-amount" data-base="1.5">1.5 cups</span></li>
+                    <li><span>Unsalted butter</span> <span class="ingredient-amount" data-base="6">6 tbsp</span></li>
+                    <li><span>Large egg</span> <span class="ingredient-amount" data-base="1">1</span></li>
+                </ul>
+
+                <h4>For the Filling</h4>
+                <ul class="ingredients-list" id="filling-ingredients">
+                    <li><span>Unsalted butter (room temp)</span> <span class="ingredient-amount" data-base="0.25">0.25 cup</span></li>
+                    <li><span>Light brown sugar</span> <span class="ingredient-amount" data-base="0.67">0.67 cup</span></li>
+                    <li><span>Cinnamon</span> <span class="ingredient-amount" data-base="1.5">1.5 tbsp</span></li>
+                </ul>
+
+                <h4>For the Icing</h4>
+                <ul class="ingredients-list" id="icing-ingredients">
+                    <li><span>Cream cheese (room temp)</span> <span class="ingredient-amount" data-base="4">4 oz</span></li>
+                    <li><span>Unsalted butter (room temp)</span> <span class="ingredient-amount" data-base="0.25">0.25 cup</span></li>
+                    <li><span>Powdered sugar</span> <span class="ingredient-amount" data-base="1">1 cup</span></li>
+                    <li><span>Vanilla extract</span> <span class="ingredient-amount" data-base="2">2 tsp</span></li>
+                </ul>
+            </div>
+
+            <div class="instructions">
+                <h3>Instructions</h3>
+                <ol>
+                    <li><strong>Mix Dry Ingredients:</strong> In a large mixing bowl, whisk together 2 cups of flour, sugar, yeast, and salt.</li>
+                    <li><strong>Warm Liquid:</strong> Combine milk and butter in a heat-safe bowl. Microwave for 30 seconds until warm to the touch (not hot!).</li>
+                    <li><strong>Combine:</strong> Pour the warm mixture into the dry ingredients, add the egg, and mix well.</li>
+                    <li><strong>Add Flour:</strong> Gradually add the remaining flour until the dough is thick and sticky.</li>
+                    <li><strong>Knead:</strong> Knead the dough for about 5-7 minutes until soft. Shape into a ball and let it rest for 10 minutes.</li>
+                    <li><strong>Roll Out:</strong> On a lightly floured surface, roll the dough into a large smooth rectangle.</li>
+                    <li><strong>Add Filling:</strong> Spread room temperature butter over the dough. Rub in the brown sugar and top with cinnamon.</li>
+                    <li><strong>Roll & Cut:</strong> Roll the dough into a tight log. Cut into 12 equal pieces using a sharp knife or unscented dental floss.</li>
+                    <li><strong>Rise:</strong> Place in a greased 9x13 dish, cover, and let rise in a warm spot for 1 hour.</li>
+                    <li><strong>Bake:</strong> Bake at 350°F (175°C) for 20-25 minutes until light golden brown.</li>
+                    <li><strong>Icing:</strong> Whisk together icing ingredients until smooth. Spread over slightly cooled rolls and enjoy!</li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="tips">
+            <h2>Chef's Tips for Success</h2>
+            <ul>
+                <li><strong>Don't Over-Flour:</strong> The dough should be slightly tacky. Too much flour makes for a dry, tough roll.</li>
+                <li><strong>Room Temp Ingredients:</strong> Ensure your butter and egg are at room temperature for the smoothest dough and icing.</li>
+                <li><strong>The Floss Trick:</strong> Use unscented dental floss to cut your rolls without squishing the delicate layers.</li>
+            </ul>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 The Cinnamon Roll Enthusiast. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const servingsInput = document.getElementById('servings');
+        const ingredientAmounts = document.querySelectorAll('.ingredient-amount');
+        const baseServings = 12;
+
+        const updateIngredients = () => {
+            const currentServings = parseFloat(servingsInput.value) || 0;
+            const ratio = currentServings / baseServings;
+
+            ingredientAmounts.forEach(el => {
+                const base = parseFloat(el.getAttribute('data-base'));
+                let newVal = base * ratio;
+
+                // Format the number nicely
+                let formattedVal;
+                if (newVal === 0) {
+                    formattedVal = '0';
+                } else if (newVal % 1 === 0) {
+                    formattedVal = newVal.toString();
+                } else {
+                    formattedVal = newVal.toFixed(2).replace(/\.?0+$/, '');
+                }
+
+                // Extract unit from the original text (e.g., "4.75 cups" -> "cups")
+                // We stored the base value in data-base, but we need to keep the unit
+                const originalContent = el.getAttribute('data-original') || el.textContent;
+                if (!el.getAttribute('data-original')) {
+                    el.setAttribute('data-original', originalContent);
+                }
+
+                const unitMatch = originalContent.match(/[a-zA-Z%]+.*$/);
+                const unit = unitMatch ? ' ' + unitMatch[0] : '';
+
+                el.textContent = formattedVal + unit;
+            });
+        };
+
+        servingsInput.addEventListener('input', updateIngredients);
+        // Initialize on load
+        updateIngredients();
+    </script>
+</body>
+</html>
